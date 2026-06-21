@@ -24,8 +24,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={inter.variable}>
-      <body className="min-h-screen flex flex-col bg-background font-sans antialiased">
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} bg-background text-foreground`}>
+      <body className="min-h-screen flex flex-col bg-background text-foreground font-sans antialiased">
         <Header />
         <main className="flex-1 flex flex-col">{children}</main>
         <Footer />
