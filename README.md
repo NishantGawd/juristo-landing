@@ -1,1 +1,0 @@
-# Juristo Portfolio & Landing Page
